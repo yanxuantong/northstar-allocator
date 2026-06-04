@@ -1,0 +1,25 @@
+{
+  "asOf": "2026-06-04T05:15:57.737Z",
+  "portfolioTotal": 31250,
+  "cashValue": 12500,
+  "holdings": [
+    {
+      "ticker": "DEMO",
+      "name": "Demo Growth Co.",
+      "quantity": 120,
+      "price": 156.25,
+      "averageCost": 121.4,
+      "marketValue": 18750,
+      "assetClass": "Equity",
+      "sector": "Technology",
+      "theme": "High-conviction growth"
+    }
+  ],
+  "dataSource": {
+    "provider": "Robinhood MCP",
+    "accountLabel": "Demo brokerage account",
+    "mode": "live",
+    "fetchedAt": "2026-06-04T05:15:57.737Z",
+    "quoteAsOf": "2026-06-04T05:15:57.737Z"
+  }
+}

@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.playwright-mcp/
+dashboard-*.png
+.DS_Store
+data/robinhood-portfolio.local.json
